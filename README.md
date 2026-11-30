@@ -119,10 +119,6 @@ South China University of Technology, Guangzhou, China
 
 ---
 
-## Acknowledgement
-
-This work was supported by the National Natural Science Foundation of China under Grant 62376100.
-
 ## License
 
 MIT License. See [LICENSE](LICENSE) for details.
