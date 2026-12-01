@@ -1,10 +1,3 @@
-"""Losses used by KR-Net (paper Eq. 1-2 and Eq. 6-8).
-
-Ported from ``src/model/loss/proxy_loss.py`` and ``src/model/loss/ssim_loss.py``
-of the research repository.  The only changes are cosmetic: no ``.cuda()``
-calls and no deprecated ``Variable``.
-"""
-
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
