@@ -1,18 +1,4 @@
 """Datasets for SCUT-DHGA style frame folders.
-
-Expected layout (identical to the SSAF / SCUT-DHGA convention)::
-
-    <frames_root>/<video_name>/0001.jpg, 0002.jpg, ...
-    <train_label_file>:  video_name, identity, True|False
-    <eval_label_file> :  video_name_1, video_name_2, 1|0
-
-Conf keys used here: ``task_name``, ``modality``, ``frames_root``,
-``train_label_file``, ``eval_label_file_root``, ``eval_label_files``,
-``frames_per_video``, ``image_size``.
-
-The datasets return frames as a ``(T, 3, H, W)`` float tensor in ``[0, 1]``.
-ImageNet normalisation happens inside the model, so the same tensors can be
-visualised directly.
 """
 
 import csv
