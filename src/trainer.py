@@ -1,19 +1,3 @@
-"""Trainer for KR-Net: DDP training + Knowledge-Relay evaluation.
-
-This follows ``src/main/trainerDDP_multistage.py`` of the research repository:
-
-* distributed training with ``DistributedSampler`` + ``SyncBatchNorm`` + ``DDP``;
-* two learning-rate groups (ImageNet backbone vs. newly added parameters) with
-  ``new_lr_step`` / ``pretrained_lr_step`` decay, exactly like the research code;
-* only rank 0 evaluates, keeps ``best_eer``/``best_epoch`` and writes checkpoints
-  (``last.pth``, ``{epoch}.pth`` when ``save_all``, ``{task}_best.pth``);
-* evaluation reports both the 1:1 EER and the **Knowledge Relay** EER
-  (``topK_beh``: physiological Top-K pruning, then behavioural selection).
-
-The single difference is that the learning-rate scheduler steps once per epoch
-instead of once per iteration, which is what ``StepLR`` is meant to do.
-"""
-
 import importlib
 import os
 import os.path as osp
