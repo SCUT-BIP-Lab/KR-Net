@@ -5,15 +5,6 @@ Single GPU (or CPU):
 
     python train.py --conf_file conf/KRNet/MG/MG_SD_KRNet.conf --mode train
 
-Distributed, torchrun (recommended):
-
-    torchrun --nproc_per_node=4 train.py --conf_file conf/KRNet/MG/MG_SD_KRNet.conf --mode train
-
-Distributed, mp.spawn (same interface as ``train_DDP_multistage.py``):
-
-    python train.py --conf_file conf/KRNet/MG/MG_SD_KRNet.conf --mode train \
-                    --distributed --gpu 0,1,2,3
-
 Evaluation:
 
     python train.py --conf_file conf/KRNet/MG/MG_SD_KRNet.conf --mode eval \
