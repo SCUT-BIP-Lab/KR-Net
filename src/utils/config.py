@@ -1,6 +1,3 @@
-"""Configuration parsing (same ``key = value`` format as the SSAF release)."""
-
-
 def parse_conf(conf_path):
     """Read a ``.conf`` file into a dict.
 
