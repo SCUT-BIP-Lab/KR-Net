@@ -1,16 +1,3 @@
-"""Evaluation utilities: 1:1 EER and the Knowledge Relay decision rule.
-
-Two protocols are reported, mirroring ``src/main/trainerDDP_multistage.py``:
-
-* **1:1 EER** — every pair of the csv is scored with the physiological feature,
-  distances are ``1 - cosine`` and the EER is the crossing point of FAR / FRR;
-* **KR EER** (``topK_beh`` in the research code) — Stage I ranks the gallery by
-  physiological distance and keeps the Top-K candidates, Stage II picks the
-  candidate with the smallest behavioural distance; the EER is computed on those
-  selected pairs and the genuine/impostor label comes from the identity field of
-  the video name.
-"""
-
 import csv
 
 import numpy as np
